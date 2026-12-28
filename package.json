@@ -1,0 +1,25 @@
+{
+  "name": "rotating-qr",
+  "version": "0.1.0",
+  "description": "Short-lived signed codes for QR check-in. Generated offline on the device, verified with a public key, accepted once.",
+  "license": "MIT",
+  "author": "Mateusz Jegerczyk",
+  "type": "module",
+  "exports": { ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" } },
+  "types": "./dist/index.d.ts",
+  "files": ["dist"],
+  "sideEffects": false,
+  "engines": { "node": ">=20.19" },
+  "repository": { "type": "git", "url": "git+https://github.com/Mangaroot/rotating-qr.git" },
+  "bugs": "https://github.com/Mangaroot/rotating-qr/issues",
+  "homepage": "https://github.com/Mangaroot/rotating-qr#readme",
+  "keywords": ["qr", "qr-code", "ed25519", "check-in", "ticket", "access-control", "offline", "react-native"],
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test",
+    "example": "npm run build && node examples/check-in.js",
+    "prepack": "npm run build"
+  },
+  "dependencies": { "@noble/curves": "^2.4.0" },
+  "devDependencies": { "typescript": "^6.0.3" }
+}
